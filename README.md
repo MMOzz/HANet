@@ -56,6 +56,7 @@ HANet is primarily a **personal learning project**. The goals include:
 * Learning **Python** programming in a real-world context
 * Understanding **communication between Raspberry Pi and Arduino nodes**
 * Exploring **home automation electronics** and RS485 networks
+* Learning more about **Raspberry Pi and Arduino hardware**, programming, and integration
 * Practicing **open-source development workflow** on GitHub
 
 > For a detailed explanation of the vision and learning goals, see [docs/vision.md](docs/vision.md).
