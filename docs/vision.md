@@ -6,9 +6,10 @@ HANet is a personal home automation network designed as a **learning-driven proj
 
 The primary objectives for the creator of HANet include:
 
-* **Learning Python** programming in a real-world context, including modules, serial communication, and web APIs
+* **Learning Python** development in a real-world context, including modules, serial communication, and web APIs
 * Understanding **communication between Raspberry Pi and Arduino nodes** using RS485
 * Exploring **home automation electronics**, sensors, and actuators
+* Learning more about **Raspberry Pi and Arduino hardware**, programming, and integration
 * Practicing **open-source development workflows** on GitHub
 * Developing skills in designing modular, scalable systems that integrate hardware and software
 
