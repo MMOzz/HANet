@@ -1,4 +1,4 @@
-#  HANet — Home Assistant Network
+# HANet — Home Assistant Network
 
 **HANet** is a personal home automation project in its very early stages, developed for private use and published as an open-source project.
 
@@ -10,7 +10,7 @@ While HANet is open source and publicly available, its primary goal is to serve 
 
 ---
 
-##  Project State
+## Project State
 
 HANet is **just getting started**.
 
@@ -24,7 +24,7 @@ Most components described below are **planned**, not yet implemented.
 
 ---
 
-##  Key Ideas
+## Key Ideas
 
 * **Network-first** — everything is a node, service, or agent
 * **Distributed by design** — no single point of failure by default
@@ -35,7 +35,7 @@ Most components described below are **planned**, not yet implemented.
 
 ---
 
-##  Philosophy
+## Philosophy
 
 HANet follows a *guardian* mindset rather than a surveillance mindset.
 
@@ -49,20 +49,23 @@ Automation should feel invisible, reliable, and respectful.
 
 ---
 
-##  Personal Learning Goals
+## Personal Learning Goals
 
 HANet is primarily a **personal learning project**. The goals include:
 
-- Learning **Python** programming in a real-world context  
-- Understanding **communication between Raspberry Pi and Arduino nodes**  
-- Exploring **home automation electronics** and RS485 networks  
-- Practicing **open-source development workflow** on GitHub  
+* Learning **Python** programming in a real-world context
+* Understanding **communication between Raspberry Pi and Arduino nodes**
+* Exploring **home automation electronics** and RS485 networks
+* Practicing **open-source development workflow** on GitHub
+
+> For a detailed explanation of the vision and learning goals, see [docs/vision.md](docs/vision.md).
+> This emphasizes that HANet is a **learning-first, experimental project**.
 
 While HANet is public and open-source, it is experimental, and its primary focus is **education and personal skill growth**.
 
 ---
 
-##  Contributing
+## Contributing
 
 HANet is a **personal project**.
 
@@ -72,7 +75,7 @@ There is no fixed roadmap and no support guarantee.
 
 ---
 
-##  Project Status
+## Project Status
 
 * **Status:** Early development / concept stage
 * **Audience:** Makers / Hobbyists / Learners
@@ -82,7 +85,7 @@ Use at your own risk.
 
 ---
 
-##  License
+## License
 
 This project is licensed under the **MIT License**.
 
@@ -90,7 +93,7 @@ You are free to use, modify, and redistribute the code.
 
 ---
 
-##  Closing Note
+## Closing Note
 
 HANet is built to solve real problems in a real home.
 
