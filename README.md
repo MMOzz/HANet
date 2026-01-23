@@ -49,6 +49,19 @@ Automation should feel invisible, reliable, and respectful.
 
 ---
 
+##  Personal Learning Goals
+
+HANet is primarily a **personal learning project**. The goals include:
+
+- Learning **Python** programming in a real-world context  
+- Understanding **communication between Raspberry Pi and Arduino nodes**  
+- Exploring **home automation electronics** and RS485 networks  
+- Practicing **open-source development workflow** on GitHub  
+
+While HANet is public and open-source, it is experimental, and its primary focus is **education and personal skill growth**.
+
+---
+
 ##  Contributing
 
 HANet is a **personal project**.
