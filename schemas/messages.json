@@ -1,0 +1,28 @@
+{
+  "protocol_version": "0.1",
+  "start_byte": "0xAA",
+  "end_byte": "0x55",
+  "commands": {
+    "PING": { "code": "0x01", "description": "Test node connectivity" },
+    "SENSOR_READ": { "code": "0x10", "description": "Request sensor values" },
+    "SENSOR_WRITE": { "code": "0x11", "description": "Send sensor data" },
+    "ACTUATOR_ON": { "code": "0x20", "description": "Turn on an actuator" },
+    "ACTUATOR_OFF": { "code": "0x21", "description": "Turn off an actuator" },
+    "STATUS_REQ": { "code": "0x30", "description": "Request node status" },
+    "STATUS_RESP": { "code": "0x31", "description": "Node status response" }
+  },
+  "node_ids": {
+    "master": "0x00",
+    "broadcast": "0x00",
+    "reserved": "0xFF"
+  },
+  "payload": {
+    "max_length": 255,
+    "checksum": "XOR of all previous bytes"
+  },
+  "timing": {
+    "node_response_timeout_ms": 100,
+    "max_retries": 3
+  },
+  "notes": "Initial RS485 message schema for HANet. Nodes are Arduino boards. Pi is master. Message formats may evolve."  
+}
