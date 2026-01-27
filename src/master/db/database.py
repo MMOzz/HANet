@@ -18,6 +18,18 @@ def init_db():
         value Text
     )
     """)
-    
+
+    conn.commit()
+    conn.close()
+
+def log_value(key, value):
+    conn = get_connection()
+    cursor = conn.cursor()
+
+    cursor.execute("""
+        INSERT INTO system_log (key, value)
+        VALUES (?, ?)
+    """, (key, value))
+
     conn.commit()
     conn.close()
