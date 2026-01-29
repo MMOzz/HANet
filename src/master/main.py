@@ -1,6 +1,9 @@
-def main():
-	print("HANet Master starting...")
-	print("RasberryPi master is running")
+from core.system_info import get_system_info
 
-if __name__ == "__main__":
-	main()
+print ("HANet Master starting...")
+
+info = get_system_info()
+print("System info:")
+for key, value in info.items():
+    print(f"  {key}: {value}")
+    
